@@ -1,8 +1,8 @@
-# Hey there! 👋 I'm Sanyuj Rathod
+# Hey there!👋 I'm Sanyuj Rathod
 
-### Aspiring Data Analyst | Turning Data into Insights
+###  Aspiring Data Analyst | Turning Data into Insights
 
-Curious mind, messy datasets, clean insights.🚀
+Curious mind, messy datasets, clean insights. 🚀
 
 I'm a Computer Science graduate passionate about exploring data, discovering patterns, and turning raw information into meaningful business insights.
 
@@ -26,28 +26,33 @@ I'm a Computer Science graduate passionate about exploring data, discovering pat
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 
-**Libraries & Technologies**
+**Python Libraries**
 
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white)
+
+**Tools & Technologies**
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
-### Featured Projects
+###  Featured Projects
 
 -  **Customer Churn Analysis** – Analyzing customer behavior and identifying churn patterns.
 -  **Sales Performance Dashboard** – Tracking business performance using Power BI and DAX.
--  **Delivery Performance Dashboard** – Exploring delivery efficiency and operational performance using Python, SQL, and React.
+-  **Delivery Performance Dashboard** – Exploring delivery efficiency using Python, SQL, and React.
 -  **Loan Default Analysis** – Exploring loan data to identify default patterns using Python, SQL, and Power BI.
 
 ---
 
-### Let's Connect!
+###  Let's Connect!
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sanyuj10)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sanyuj-rathod/)
 
 ---
 
-*"Turning numbers into stories, one dataset at a time."*
+*"Turning numbers into stories, one dataset at a time."* 
